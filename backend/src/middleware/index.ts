@@ -4,6 +4,7 @@ import helmet from "helmet";
 import morgan from "morgan";
 import { config } from "@/config/index.js";
 import { errorHandler } from "./errorHandler.js";
+import express from "express"
 
 /**
  * Setup all middleware

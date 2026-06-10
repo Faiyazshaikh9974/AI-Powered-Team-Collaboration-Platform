@@ -1,4 +1,4 @@
-import express from "express";
+import express from "express"
 import { config, validateConfig } from "@/config/index.js";
 import { logger } from "@/utils/logger.js";
 import { setupMiddleware } from "@/middleware/index.js";

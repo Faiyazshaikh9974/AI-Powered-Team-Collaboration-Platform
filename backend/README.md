@@ -2,6 +2,23 @@
 
 A production-grade Node.js backend server built with TypeScript and Express.
 
+---
+
+## 🎓 NEW TO THIS BACKEND? START HERE!
+
+**If you're new to TypeScript/Express backend development, read this first:**
+
+### Choose Your Learning Path:
+- 👨‍💻 **Learn by Doing:** → [HANDS_ON_TUTORIAL.md](./HANDS_ON_TUTORIAL.md) (Build a Todo API!)
+- 📖 **Learn Theory First:** → [TYPESCRIPT_GUIDE.md](./TYPESCRIPT_GUIDE.md) (Complete reference)
+- 🗺️ **Visual Learner:** → [QUICK_REFERENCE.md](./QUICK_REFERENCE.md) (Diagrams & flowcharts)
+- ⚡ **Need It Fast:** → [CHEAT_SHEET.md](./CHEAT_SHEET.md) (Quick syntax reference)
+- 🎯 **Confused Where to Start?** → [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) (Personalized paths)
+
+**Time to get productive: 30 minutes - 3 hours** (depending on learning style)
+
+---
+
 ## Features
 
 - ✅ TypeScript for type safety
